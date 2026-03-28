@@ -1,0 +1,52 @@
+{
+  "model": "GPT (Pre-Norm Transformer)",
+  "params": "10.79M",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090 Ti",
+  "hyperparameters": {
+    "batch_size": 32,
+    "block_size": 256,
+    "n_embd": 384,
+    "n_head": 6,
+    "n_layer": 6,
+    "dropout": 0.2,
+    "lr": 0.0001,
+    "max_iters": 3000
+  },
+  "training_time_seconds": 277.93,
+  "training_time_readable": "4m 37s",
+  "loss_log": [
+    {
+      "step": 0,
+      "train_loss": 4.365,
+      "val_loss": 4.364
+    },
+    {
+      "step": 500,
+      "train_loss": 2.4275,
+      "val_loss": 2.4489
+    },
+    {
+      "step": 1000,
+      "train_loss": 2.188,
+      "val_loss": 2.2216
+    },
+    {
+      "step": 1500,
+      "train_loss": 1.9777,
+      "val_loss": 2.0589
+    },
+    {
+      "step": 2000,
+      "train_loss": 1.8331,
+      "val_loss": 1.9531
+    },
+    {
+      "step": 2500,
+      "train_loss": 1.7165,
+      "val_loss": 1.8667
+    }
+  ],
+  "final_train_loss": 1.7165,
+  "final_val_loss": 1.8667
+}

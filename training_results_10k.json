@@ -1,0 +1,56 @@
+{
+  "loss_log": [
+    {
+      "step": 0,
+      "train_loss": 1.6348,
+      "val_loss": 1.8033
+    },
+    {
+      "step": 1000,
+      "train_loss": 1.4629,
+      "val_loss": 1.6601
+    },
+    {
+      "step": 2000,
+      "train_loss": 1.3535,
+      "val_loss": 1.5947
+    },
+    {
+      "step": 3000,
+      "train_loss": 1.272,
+      "val_loss": 1.536
+    },
+    {
+      "step": 4000,
+      "train_loss": 1.2168,
+      "val_loss": 1.5027
+    },
+    {
+      "step": 5000,
+      "train_loss": 1.1669,
+      "val_loss": 1.4972
+    },
+    {
+      "step": 6000,
+      "train_loss": 1.1235,
+      "val_loss": 1.4828
+    },
+    {
+      "step": 7000,
+      "train_loss": 1.0819,
+      "val_loss": 1.4924
+    },
+    {
+      "step": 8000,
+      "train_loss": 1.042,
+      "val_loss": 1.4942
+    },
+    {
+      "step": 9000,
+      "train_loss": 1.0062,
+      "val_loss": 1.5169
+    }
+  ],
+  "time": "14m 29s",
+  "total_steps": "3000 + 10000 = 13000"
+}
